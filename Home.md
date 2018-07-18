@@ -1,5 +1,5 @@
 What is this?
-As implemented an API system in Tabbles 4 (that works also in Confidential 1.x), we coded a simple plugin to help you develop your own. Our apps are written in .net and the APIs have to be called in C#. We used WPF for the GUI but that's not a requirement. 
+As implemented an API system in Tabbles 4 and 5 (that works also in Confidential 1.x), we coded a simple plugin to help you develop your own. Our apps are written in .net and the APIs have to be called in C#. We used WPF for the GUI but that's not a requirement. 
 
 ## Building and deploying
 * Open and build the solution with Visual Studio
