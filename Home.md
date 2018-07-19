@@ -6,9 +6,9 @@ As implemented an API system in Tabbles 4 and 5 (that works also in Confidential
 * FSharp.Core.dll
 * TaggerLibCSharp.dll
 * TaggerLogic.dll
-1. Open the solution and build it in Visual Studio
-1. Put the output "testplugin.dll" in _%appdata%\Tabbles\Plugins_ (or _%appdata%\Confidential\Plugins_ )
-1. Run Tabbles (or Confidential) and check in the Plugins menu
+2. Open the solution and build it in Visual Studio
+3. Put the output "testplugin.dll" in _%appdata%\Tabbles\Plugins_ (or _%appdata%\Confidential\Plugins_ )
+4. Run Tabbles (or Confidential) and check in the Plugins menu
 
 ## Api functions we implemented so far
 As of (16-Oct-17) we implemented 3x API functions (in plugin.cs), to be called with _await_: 
