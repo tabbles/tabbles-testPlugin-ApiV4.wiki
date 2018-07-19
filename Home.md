@@ -2,7 +2,7 @@ What is this?
 As implemented an API system in Tabbles 4 and 5 (that works also in Confidential 1.x), we coded a simple plugin to help you develop your own. Our apps are written in .net and the APIs have to be called in C#. We used WPF for the GUI but that's not a requirement. 
 
 ## Building and deploying
-* Unzip the files and copy into tabbles-testPlugin-ApiV4-master\lib the 3 dlls (they are in the Tabbles or Confidential install folder):
+* Unzip the files and copy into **tabbles-testPlugin-ApiV4-master\lib** the 3 dlls (they are in the Tabbles or Confidential install folder):
 * * FSharp.Core.dll
 * * TaggerLibCSharp.dll
 * * TaggerLogic.dll
